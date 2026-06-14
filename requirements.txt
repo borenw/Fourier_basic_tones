@@ -1,0 +1,6 @@
+voila
+numpy
+scipy
+matplotlib
+ipywidgets
+ipympl
